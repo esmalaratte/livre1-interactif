@@ -81,8 +81,8 @@ body.spread .page:not(.L)::after{content:"";position:absolute;top:0;bottom:0;lef
 /* p. 15 : les jambes se balancent (deux dessins en alternance) */
 .page.on .mf.legs img.a{animation:jambesA 1.8s ease-in-out 1s infinite}
 .page.on .mf.legs img.b{animation:jambesB 1.8s ease-in-out 1s infinite}
-@keyframes jambesA{0%,38%{opacity:1}50%,88%{opacity:0}100%{opacity:1}}
-@keyframes jambesB{0%,38%{opacity:0}50%,88%{opacity:1}100%{opacity:0}}
+@keyframes jambesA{0%,49.99%{opacity:1}50%,100%{opacity:0}}
+@keyframes jambesB{0%,49.99%{opacity:0}50%,100%{opacity:1}}
 @keyframes foulee{to{transform:translateX(-100%)}}
 .page.on .mf.cross .spr img{animation:foulee 1.6s steps(4) .3s infinite}
 .page.on .mf.walk .spr img{animation:foulee 1.6s steps(4) .2s 1.5}
