@@ -13,7 +13,6 @@
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--fg);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;overflow:hidden;height:100dvh}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -101,7 +100,6 @@ body.spread .page:not(.L)::after{content:"";position:absolute;top:0;bottom:0;lef
 @keyframes saut{0%,100%{transform:none}35%{transform:translateY(-4%) rotate(-2deg)}70%{transform:translateY(0) rotate(1.2deg)}}
 .mf.cover.hop img{animation:hoche .7s ease-in-out;transform-origin:30% 100%}
 @keyframes hoche{0%,100%{transform:none}40%{transform:rotate(-1.2deg)}75%{transform:rotate(.6deg)}}
-@media (prefers-reduced-motion:reduce){.js .fil path{stroke-dashoffset:0}.js .mf:not(.cover) .in{opacity:1}}
 </style>
 <main class="book" id="book" tabindex="0" aria-label="Livre, pages à faire défiler horizontalement">
 <div class="pad"></div><div class="blank first"></div>
